@@ -1,3 +1,3 @@
-print ("Hello")
-print ("hello world")
-print ("banana")
+print ("Hello!")
+print ("hello world!")
+print ("banana!")
